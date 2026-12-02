@@ -1,0 +1,42 @@
+# Local environment and secrets (never commit actual values)
+.env
+.env.*
+_env
+*.env
+!.env.example
+!.env.hosting.example
+.envrc
+secrets/
+credentials/
+.secret/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*service-account*.json
+*service_account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+credentials.json
+secrets.json
+client_secret*.json
+*.sqlite
+*.sqlite3
+*.db
+
+# Local dependencies, caches and logs
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+logs/
+*.log
+.DS_Store
+Thumbs.db
+*.zip
+# Keep model/*.npz and frontend/welcome-build/ tracked: needed at runtime.

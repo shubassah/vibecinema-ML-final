@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: vibecheck-cinema-ml
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: SENTIMENT_API_KEY
+        sync: false
+      - key: MODEL_THREADS
+        value: "1"
+      - key: REQUIRE_SENTIMENT_API_KEY
+        value: "1"

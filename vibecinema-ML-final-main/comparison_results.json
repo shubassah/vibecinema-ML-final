@@ -1,0 +1,19 @@
+{
+  "fixture_count": 60,
+  "eligible_sentiment_count": 52,
+  "hinglish_max_probability_difference": 2.7755575615628914e-16,
+  "hinglish_threshold_agreement": 60,
+  "fp32_reference": {
+    "argmax_agreement": 51,
+    "decision_agreement": 51,
+    "max_probability_difference": 0.036072492599487305,
+    "mean_probability_difference": 0.003277431707829237
+  },
+  "torch_dynamic_int8_reference": {
+    "argmax_agreement": 50,
+    "decision_agreement": 48,
+    "max_probability_difference": 0.2943248152732849,
+    "mean_probability_difference": 0.03626849129796028
+  },
+  "note": "Handwritten fixtures, same lightweight tokenizer for all reference passes; not an accuracy benchmark. Original Hugging Face tokenizer runtime unavailable."
+}

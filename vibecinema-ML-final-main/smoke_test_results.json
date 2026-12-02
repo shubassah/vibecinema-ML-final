@@ -1,0 +1,80 @@
+{
+  "health": true,
+  "auth_401": true,
+  "predict_contract": true,
+  "analyze_contract": true,
+  "six_filter_examples": [
+    {
+      "label": "Positive",
+      "confidence": 0.9765,
+      "reason": null,
+      "cleaned_text": "The acting was brilliant and the story was amazing.",
+      "prob_positive": 0.9765,
+      "prob_neutral": 0.0189,
+      "prob_negative": 0.0046
+    },
+    {
+      "label": "Negative",
+      "confidence": 0.9866,
+      "reason": null,
+      "cleaned_text": "Terrible pacing and a boring predictable plot overall.",
+      "prob_positive": 0.0055,
+      "prob_neutral": 0.0079,
+      "prob_negative": 0.9866
+    },
+    {
+      "label": "Neutral",
+      "confidence": 0.938,
+      "reason": "neutral",
+      "cleaned_text": "I watched this yesterday with my friends at the cinema.",
+      "prob_positive": 0.0529,
+      "prob_neutral": 0.938,
+      "prob_negative": 0.0091
+    },
+    {
+      "label": "Skipped",
+      "confidence": 0.0,
+      "reason": "hinglish",
+      "cleaned_text": "Ye movie bahut achi hai",
+      "prob_positive": null,
+      "prob_neutral": null,
+      "prob_negative": null
+    },
+    {
+      "label": "Skipped",
+      "confidence": 0.0,
+      "reason": "too_short",
+      "cleaned_text": "",
+      "prob_positive": null,
+      "prob_neutral": null,
+      "prob_negative": null
+    },
+    {
+      "label": "Skipped",
+      "confidence": 0.0,
+      "reason": "non_english",
+      "cleaned_text": "\u092f\u0939 \u092b\u093f\u0932\u094d\u092e \u0905\u091a\u094d\u091b\u0940 \u0939\u0948",
+      "prob_positive": null,
+      "prob_neutral": null,
+      "prob_negative": null
+    }
+  ],
+  "aggregate": {
+    "received": 6,
+    "positive": 1,
+    "negative": 1,
+    "scored": 2,
+    "removed": 4,
+    "removed_by_reason": {
+      "neutral": 1,
+      "hinglish": 1,
+      "too_short": 1,
+      "non_english": 1
+    },
+    "positive_pct": 50.0
+  },
+  "100_short_comments_seconds": 1.624,
+  "100_max_length_comments_seconds": 11.854,
+  "peak_service_rss_mib_linux": 246.22,
+  "note": "Local process, not Render container; one CPU BLAS thread, no cloud quota throttling."
+}
